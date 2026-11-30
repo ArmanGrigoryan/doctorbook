@@ -1,0 +1,299 @@
+{
+  "skip": "Aller au contenu",
+  "nav": {
+    "language": "Langue",
+    "admin": "Connexion équipe",
+    "specialties": "Spécialités",
+    "doctors": "Médecins",
+    "book": "Réserver",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Notice de confidentialité (espace réservé)",
+    "demo": "Zonnebloem est une démo de portfolio. Le centre, les prix et les médecins sont fictifs."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "invalid": "E-mail ou mot de passe incorrect.",
+    "demoHint": "Comptes démo : owner@doctorbook.demo ou staff@doctorbook.demo, mot de passe demo1234"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "body": "Votre message",
+    "bodyHint": "Au moins 10 caractères.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi…",
+    "privacy": "Nous gardons votre nom, e-mail et message uniquement pour vous répondre.",
+    "thanksTitle": "Merci !",
+    "thanks": "Votre message est bien reçu. Nous répondons sous deux jours ouvrables.",
+    "lead": "Questions sur une visite ? Écrivez-nous, nous répondons sous un jour. En cas d'urgence, appelez le 112."
+  },
+  "conterr": {
+    "INVALID": "Vérifiez le formulaire : un nom, un e-mail valide, un sujet et un message d'au moins 10 caractères.",
+    "SPAM": "Votre message ressemble à du spam et n'a pas été envoyé.",
+    "TOO_MANY": "Trop de messages de cet e-mail aujourd'hui.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "messages": "Messages",
+      "activity": "Activité",
+      "signOut": "Se déconnecter",
+      "appts": "Rendez-vous",
+      "wait": "Liste d'attente",
+      "doctors": "Médecins",
+      "specialties": "Spécialités"
+    },
+    "forbidden": "Vous n'avez pas accès à cette page.",
+    "done": "Enregistré.",
+    "save": "Enregistrer",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "open": "Ouvrir",
+    "empty": "Rien ici pour le moment.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Marquer traité",
+      "reopen": "Rouvrir"
+    },
+    "activity": {
+      "title": "Historique d'activité"
+    },
+    "errors": {
+      "INVALID": "Vérifiez la saisie.",
+      "NOT_FOUND": "Cet élément n'existe pas.",
+      "DUPLICATE": "Cela existe déjà.",
+      "SPAM": "Rejeté comme spam.",
+      "TOO_MANY": "Trop de demandes.",
+      "BAD_STATE": "Ce n'est pas possible dans l'état actuel.",
+      "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela.",
+      "TOO_EARLY": "Un rendez-vous ne peut être terminé ou absent qu'après son début.",
+      "HAS_BOOKINGS": "Cela entre en conflit avec des rendez-vous confirmés. Déplacez-les ou annulez-les d'abord."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "today": "Patients aujourd'hui",
+      "upcoming": "Rendez-vous à venir",
+      "waiting": "En attente",
+      "month": "Recettes du mois"
+    },
+    "ap": {
+      "title": "Rendez-vous",
+      "day": "Jour",
+      "show": "Afficher",
+      "none": "Aucun rendez-vous ce jour-là.",
+      "complete": "Terminé",
+      "noShow": "Absent",
+      "cancel": "Annuler",
+      "with": "avec {doctor}",
+      "filled": "Personnes en attente réservées dans le créneau libéré : {n}."
+    },
+    "wl": {
+      "title": "Liste d'attente",
+      "lead": "Les plus anciens d'abord. Quand un créneau est annulé, la personne qui attend depuis le plus longtemps et dont la visite y tient est réservée automatiquement.",
+      "who": "Patient",
+      "specialty": "Spécialité",
+      "day": "Jour",
+      "kind": "Visite",
+      "status": "Statut",
+      "cancel": "Retirer",
+      "none": "Personne n'attend."
+    },
+    "dr": {
+      "title": "Médecins",
+      "add": "Ajouter un médecin",
+      "name": "Nom",
+      "specialty": "Spécialité",
+      "hide": "Masquer",
+      "show": "Afficher",
+      "hours": "Jours de travail",
+      "hint": "Utilisez l'heure sur 24 h, par ex. 09:00. Laissez le début vide pour un jour de congé. La pause est facultative.",
+      "start": "De",
+      "end": "À",
+      "breakFrom": "Pause de",
+      "breakTo": "Pause à",
+      "timeOff": "Congés",
+      "from": "De (date et heure)",
+      "to": "À (date et heure)",
+      "reason": "Motif (facultatif)",
+      "addOff": "Ajouter un congé",
+      "remove": "Supprimer"
+    },
+    "sp": {
+      "title": "Spécialités",
+      "nameEn": "Nom (anglais)",
+      "nameNl": "Nom (néerlandais)",
+      "nameFr": "Nom (français)",
+      "firstMinutes": "Première visite, minutes (par 5)",
+      "followMinutes": "Suivi, minutes (pas plus long qu'une première visite)",
+      "firstPrice": "Prix première visite en euros",
+      "followPrice": "Prix suivi en euros",
+      "new": "Ajouter une spécialité",
+      "hide": "Masquer",
+      "show": "Afficher"
+    }
+  },
+  "meta": {
+    "homeTitle": "Centre médical Zonnebloem à Gand – prenez rendez-vous en ligne",
+    "homeDesc": "Centre médical démo : réservez une première visite ou un suivi chez un généraliste, cardiologue ou dermatologue, ou inscrivez-vous sur la liste d'attente d'un jour complet.",
+    "specialtiesTitle": "Spécialités et tarifs – Centre médical Zonnebloem",
+    "specialtiesDesc": "Durée et prix d'une première visite et d'un suivi par spécialité.",
+    "doctorsTitle": "Nos médecins – Centre médical Zonnebloem",
+    "doctorsDesc": "Quel médecin reçoit pour quelle spécialité, et quand.",
+    "bookTitle": "Prendre rendez-vous – Centre médical Zonnebloem",
+    "bookDesc": "Choisissez une spécialité, première visite ou suivi et un jour, puis un créneau libre ou la liste d'attente."
+  },
+  "demoBanner": "Site démo – centre médical fictif. Les réservations sont gratuites dans cette démo et aucun e-mail n'est envoyé. Pas pour de vrais avis médicaux ou urgences.",
+  "privacy": {
+    "title": "Notice de confidentialité (espace réservé)",
+    "p1": "Ceci est un site démo. Remplacez ce texte par votre vraie notice avant la mise en ligne.",
+    "p2": "Un rendez-vous conserve votre nom, e-mail, téléphone facultatif et le motif indiqué. Les symptômes cochés sont seulement vérifiés et jamais conservés.",
+    "p3": "Une visite terminée est mémorisée afin qu'un suivi dans l'année puisse être réservé à la durée plus courte."
+  },
+  "kind": {
+    "FIRST": "Première visite",
+    "FOLLOW_UP": "Suivi (vu ici au cours de la dernière année)"
+  },
+  "flag": {
+    "chest": "Douleur ou oppression thoracique",
+    "breathing": "Difficulté respiratoire sévère",
+    "stroke": "Faiblesse soudaine d'un côté, troubles de la parole ou visage affaissé",
+    "bleeding": "Saignement abondant qui ne s'arrête pas",
+    "consciousness": "Évanouissement ou confusion"
+  },
+  "home": {
+    "kicker": "Gand · médecine générale et spécialisée",
+    "title": "Un médecin au bon moment.",
+    "lead": "Réservez une première visite ou un suivi plus court. Si le jour est complet, inscrivez-vous sur la liste d'attente : quand quelqu'un annule, le créneau libéré va à la personne qui attend depuis le plus longtemps.",
+    "cta": "Prendre rendez-vous",
+    "specialtiesTitle": "Nos spécialités",
+    "rulesTitle": "Comment ça marche",
+    "rules": "Un suivi est plus court et moins cher, et nécessite une visite terminée avec la même spécialité l'an dernier. Annulez en ligne jusqu'à 24 heures avant.",
+    "urgentTitle": "En cas d'urgence",
+    "urgent": "Douleur thoracique, difficultés respiratoires sévères, signes d'AVC ou saignement abondant nécessitent une ambulance : appelez le 112. Nous ne les réservons pas en ligne."
+  },
+  "sp": {
+    "title": "Spécialités et tarifs",
+    "lead": "Un suivi est réservé aux patients vus dans la même spécialité l'an dernier.",
+    "first": "Première visite",
+    "follow": "Suivi",
+    "book": "Réserver"
+  },
+  "dr": {
+    "title": "Nos médecins",
+    "lead": "Chaque médecin reçoit pour une spécialité.",
+    "specialty": "Spécialité",
+    "hours": "Jours de travail"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} h {m} min",
+    "hOnly": "{h} h"
+  },
+  "day": {
+    "1": "Lundi",
+    "2": "Mardi",
+    "3": "Mercredi",
+    "4": "Jeudi",
+    "5": "Vendredi",
+    "6": "Samedi",
+    "7": "Dimanche"
+  },
+  "bk": {
+    "title": "Prendre rendez-vous",
+    "lead": "Réservez au moins deux heures à l'avance, jusqu'à 30 jours. Annulation gratuite jusqu'à 24 heures avant.",
+    "specialty": "Spécialité",
+    "kind": "Type de visite",
+    "day": "Jour",
+    "show": "Voir les créneaux libres",
+    "summary": "{time} · {price}",
+    "times": "Créneaux libres le {day}",
+    "full": "Aucun créneau libre ce jour-là. Inscrivez-vous sur la liste d'attente : si un créneau est annulé, la personne qui attend depuis le plus longtemps est réservée automatiquement.",
+    "pickOne": "Choisissez d'abord une spécialité et un jour.",
+    "redTitle": "Avez-vous l'un de ceux-ci en ce moment ?",
+    "details": "À propos de vous",
+    "reason": "Motif de la visite (facultatif)",
+    "name": "Votre nom",
+    "email": "E-mail (pour votre lien privé)",
+    "phone": "Téléphone (facultatif)",
+    "hp": "Laissez ce champ vide",
+    "submit": "Confirmer le rendez-vous",
+    "submitting": "Réservation…",
+    "join": "Liste d'attente",
+    "joining": "Inscription…"
+  },
+  "bkerr": {
+    "INVALID": "Vérifiez votre nom, e-mail et téléphone.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "SLOT_TAKEN": "Désolé, ce créneau vient d'être pris. Choisissez-en un autre.",
+    "CLOSED": "Nous sommes fermés ce jour-là.",
+    "OUT_OF_WINDOW": "Vous pouvez réserver à partir d'aujourd'hui jusqu'à 30 jours.",
+    "TOO_MANY": "Vous avez déjà trois rendez-vous à venir.",
+    "NOT_FOUND": "Cette spécialité n'est pas disponible.",
+    "FOLLOWUP_NOT_ALLOWED": "Un suivi nécessite une visite terminée dans cette spécialité l'an dernier. Réservez une première visite.",
+    "RED_FLAG": "Ces symptômes nécessitent une aide urgente, pas un rendez-vous. Appelez le 112 maintenant.",
+    "WAIT_NOT_NEEDED": "Il y a des créneaux libres ce jour-là, la liste d'attente n'est pas nécessaire. Voir les créneaux libres.",
+    "TOO_MANY_WAITING": "Vous êtes déjà sur la liste d'attente pour deux jours.",
+    "DUPLICATE": "Vous êtes déjà sur la liste d'attente pour ce jour et cette spécialité.",
+    "generic": "Une erreur est survenue. Réessayez."
+  },
+  "bm": {
+    "title": "Votre rendez-vous",
+    "newNote": "Réservé ! Gardez cette page : le lien est privé et sert à annuler.",
+    "status": {
+      "CONFIRMED": "Confirmé",
+      "COMPLETED": "Terminé",
+      "CANCELLED": "Annulé",
+      "NO_SHOW": "Absent"
+    },
+    "when": "Quand",
+    "doctor": "Médecin",
+    "specialty": "Spécialité",
+    "kind": "Visite",
+    "duration": "Dure environ",
+    "price": "Prix",
+    "reason": "Motif",
+    "fromWait": "Réservé depuis la liste d'attente",
+    "cancel": "Annuler ce rendez-vous",
+    "cancelled": "Rendez-vous annulé.",
+    "late": "L'annulation en ligne ferme 24 heures avant. Appelez le centre.",
+    "err": {
+      "LATE": "Trop tard pour annuler en ligne. Appelez le centre.",
+      "BAD_STATE": "Ce rendez-vous ne peut plus être annulé.",
+      "NOT_FOUND": "Ce lien n'est pas valide."
+    }
+  },
+  "wl": {
+    "title": "Votre place sur la liste d'attente",
+    "newNote": "Vous êtes sur la liste d'attente. Si un créneau ce jour-là est annulé et que votre visite y tient, vous êtes réservé automatiquement. Gardez ce lien privé pour voir ce qui s'est passé.",
+    "status": {
+      "WAITING": "En attente",
+      "BOOKED": "Réservé",
+      "CANCELLED": "Annulé"
+    },
+    "day": "Jour",
+    "specialty": "Spécialité",
+    "kind": "Visite",
+    "booked": "Un créneau s'est libéré et vous avez été réservé :",
+    "view": "Voir le rendez-vous",
+    "leave": "Quitter la liste d'attente",
+    "left": "Vous avez quitté la liste d'attente.",
+    "err": {
+      "BAD_STATE": "Cette place ne peut plus être abandonnée.",
+      "NOT_FOUND": "Ce lien n'est pas valide."
+    }
+  }
+}

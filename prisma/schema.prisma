@@ -1,0 +1,174 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---- Shell models (keep): users, contact messages, activity log. Add the domain models below and extend Role if needed. ----
+enum Role {
+  OWNER
+  STAFF
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  role         Role     @default(STAFF)
+  createdAt    DateTime @default(now())
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  messageNo Int      @unique @default(autoincrement())
+  name      String
+  email     String
+  topic     String
+  body      String
+  handled   Boolean  @default(false)
+  locale    String   @default("en")
+  createdAt DateTime @default(now())
+}
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  actor     String
+  action    String
+  entity    String
+  entityId  String?
+  detail    String?
+  createdAt DateTime @default(now())
+}
+
+// ---- Domain: doctor appointments (first visit vs follow-up decides time and price; a full day has a waiting list that fills cancelled times automatically) ----
+enum VisitKind {
+  FIRST
+  FOLLOW_UP
+}
+
+enum ApptStatus {
+  CONFIRMED
+  COMPLETED
+  CANCELLED
+  NO_SHOW
+}
+
+enum WaitStatus {
+  WAITING
+  BOOKED
+  CANCELLED
+}
+
+model Specialty {
+  id            String        @id @default(cuid())
+  slug          String        @unique
+  nameEn        String
+  nameNl        String
+  nameFr        String
+  firstMinutes  Int
+  followMinutes Int
+  firstCents    Int
+  followCents   Int
+  active        Boolean       @default(true)
+  position      Int           @default(0)
+  doctors       Doctor[]
+  appointments  Appointment[]
+  waits         WaitEntry[]
+}
+
+model Doctor {
+  id           String        @id @default(cuid())
+  slug         String        @unique
+  name         String
+  specialtyId  String
+  specialty    Specialty     @relation(fields: [specialtyId], references: [id])
+  active       Boolean       @default(true)
+  days         WorkDay[]
+  timeOff      TimeOff[]
+  appointments Appointment[]
+}
+
+// weekday 1 = Monday ... 7 = Sunday; times are minutes from midnight, Brussels time.
+model WorkDay {
+  id         String @id @default(cuid())
+  doctorId   String
+  doctor     Doctor @relation(fields: [doctorId], references: [id], onDelete: Cascade)
+  weekday    Int
+  startMin   Int
+  endMin     Int
+  breakStart Int?
+  breakEnd   Int?
+
+  @@unique([doctorId, weekday])
+}
+
+model TimeOff {
+  id       String   @id @default(cuid())
+  doctorId String
+  doctor   Doctor   @relation(fields: [doctorId], references: [id], onDelete: Cascade)
+  startsAt DateTime
+  endsAt   DateTime
+  reason   String?
+
+  @@index([doctorId, startsAt])
+}
+
+model Patient {
+  id           String        @id @default(cuid())
+  email        String        @unique
+  name         String
+  phone        String?
+  createdAt    DateTime      @default(now())
+  appointments Appointment[]
+  waits        WaitEntry[]
+}
+
+model Appointment {
+  id           String     @id @default(cuid())
+  token        String     @unique
+  doctorId     String
+  doctor       Doctor     @relation(fields: [doctorId], references: [id])
+  patientId    String
+  patient      Patient    @relation(fields: [patientId], references: [id])
+  specialtyId  String
+  specialty    Specialty  @relation(fields: [specialtyId], references: [id])
+  kind         VisitKind
+  reason       String?
+  fromWaitlist Boolean    @default(false)
+  startsAt     DateTime
+  endsAt       DateTime
+  blockedUntil DateTime
+  minutes      Int
+  cents        Int
+  status       ApptStatus @default(CONFIRMED)
+  createdAt    DateTime   @default(now())
+  cancelledAt  DateTime?
+  wait         WaitEntry?
+
+  @@index([doctorId, startsAt])
+  @@index([patientId, status])
+  @@index([specialtyId, startsAt])
+  @@index([startsAt])
+}
+
+// Someone waiting for any doctor of a specialty on a day that had no free time. day is an ISO date (YYYY-MM-DD).
+model WaitEntry {
+  id            String       @id @default(cuid())
+  token         String       @unique
+  specialtyId   String
+  specialty     Specialty    @relation(fields: [specialtyId], references: [id])
+  patientId     String
+  patient       Patient      @relation(fields: [patientId], references: [id])
+  day           String
+  kind          VisitKind
+  status        WaitStatus   @default(WAITING)
+  createdAt     DateTime     @default(now())
+  appointmentId String?      @unique
+  appointment   Appointment? @relation(fields: [appointmentId], references: [id])
+
+  @@index([specialtyId, day, status, createdAt])
+}

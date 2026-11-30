@@ -1,0 +1,299 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "language": "Taal",
+    "admin": "Personeel",
+    "specialties": "Specialismen",
+    "doctors": "Dokters",
+    "book": "Nu boeken",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacyverklaring (plaatshouder)",
+    "demo": "Zonnebloem is een portfolio-demo. Het centrum, de prijzen en de dokters zijn fictief."
+  },
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "home": "Terug naar home"
+  },
+  "login": {
+    "title": "Personeel inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "invalid": "Verkeerd e-mailadres of wachtwoord.",
+    "demoHint": "Demo-accounts: owner@doctorbook.demo of staff@doctorbook.demo, wachtwoord demo1234"
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "name": "Je naam",
+    "email": "E-mail",
+    "topic": "Onderwerp",
+    "body": "Je bericht",
+    "bodyHint": "Minstens 10 tekens.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bericht versturen",
+    "submitting": "Bezig met verzenden…",
+    "privacy": "We bewaren je naam, e-mail en bericht enkel om je te antwoorden.",
+    "thanksTitle": "Bedankt!",
+    "thanks": "Je bericht is binnen. We antwoorden binnen twee werkdagen.",
+    "lead": "Vragen over een bezoek? Schrijf ons en we antwoorden binnen een dag. Bel 112 bij een noodgeval."
+  },
+  "conterr": {
+    "INVALID": "Controleer het formulier: een naam, een geldig e-mailadres, een onderwerp en een bericht van minstens 10 tekens.",
+    "SPAM": "Je bericht lijkt spam en werd niet verstuurd.",
+    "TOO_MANY": "Te veel berichten van dit e-mailadres vandaag.",
+    "generic": "Er ging iets mis. Probeer het opnieuw."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "messages": "Berichten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden",
+      "appts": "Afspraken",
+      "wait": "Wachtlijst",
+      "doctors": "Dokters",
+      "specialties": "Specialismen"
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina.",
+    "done": "Opgeslagen.",
+    "save": "Opslaan",
+    "create": "Maken",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "open": "Openen",
+    "empty": "Hier staat nog niets.",
+    "ms": {
+      "title": "Berichten",
+      "markHandled": "Markeer afgehandeld",
+      "reopen": "Heropenen"
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis"
+    },
+    "errors": {
+      "INVALID": "Controleer de invoer.",
+      "NOT_FOUND": "Dat item bestaat niet.",
+      "DUPLICATE": "Dat bestaat al.",
+      "SPAM": "Afgewezen als spam.",
+      "TOO_MANY": "Te veel aanvragen.",
+      "BAD_STATE": "Dat is niet mogelijk in de huidige toestand.",
+      "FORBIDDEN": "Dat mag je niet doen.",
+      "TOO_EARLY": "Een afspraak kan pas afgewerkt of niet-verschenen zijn nadat ze begonnen is.",
+      "HAS_BOOKINGS": "Dat botst met bevestigde afspraken. Verplaats of annuleer die eerst."
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "today": "Patiënten vandaag",
+      "upcoming": "Komende afspraken",
+      "waiting": "Wachtenden",
+      "month": "Opbrengst deze maand"
+    },
+    "ap": {
+      "title": "Afspraken",
+      "day": "Dag",
+      "show": "Toon",
+      "none": "Geen afspraken die dag.",
+      "complete": "Afgewerkt",
+      "noShow": "Niet verschenen",
+      "cancel": "Annuleren",
+      "with": "bij {doctor}",
+      "filled": "Wachtenden ingeboekt in het vrijgekomen uur: {n}."
+    },
+    "wl": {
+      "title": "Wachtlijst",
+      "lead": "Oudste eerst. Wordt een uur geannuleerd, dan wordt de langst wachtende wiens bezoek past automatisch ingeboekt.",
+      "who": "Patiënt",
+      "specialty": "Specialisme",
+      "day": "Dag",
+      "kind": "Bezoek",
+      "status": "Status",
+      "cancel": "Verwijderen",
+      "none": "Niemand wacht."
+    },
+    "dr": {
+      "title": "Dokters",
+      "add": "Dokter toevoegen",
+      "name": "Naam",
+      "specialty": "Specialisme",
+      "hide": "Verbergen",
+      "show": "Tonen",
+      "hours": "Werkdagen",
+      "hint": "Gebruik 24-uurstijden zoals 09:00. Laat het begin leeg voor een vrije dag. De pauze is optioneel.",
+      "start": "Van",
+      "end": "Tot",
+      "breakFrom": "Pauze van",
+      "breakTo": "Pauze tot",
+      "timeOff": "Verlof",
+      "from": "Van (datum en uur)",
+      "to": "Tot (datum en uur)",
+      "reason": "Reden (optioneel)",
+      "addOff": "Verlof toevoegen",
+      "remove": "Verwijderen"
+    },
+    "sp": {
+      "title": "Specialismen",
+      "nameEn": "Naam (Engels)",
+      "nameNl": "Naam (Nederlands)",
+      "nameFr": "Naam (Frans)",
+      "firstMinutes": "Eerste bezoek, minuten (stappen van 5)",
+      "followMinutes": "Opvolging, minuten (niet langer dan een eerste bezoek)",
+      "firstPrice": "Prijs eerste bezoek in euro",
+      "followPrice": "Prijs opvolging in euro",
+      "new": "Specialisme toevoegen",
+      "hide": "Verbergen",
+      "show": "Tonen"
+    }
+  },
+  "meta": {
+    "homeTitle": "Medisch Centrum Zonnebloem in Gent – boek online een dokter",
+    "homeDesc": "Demo-medisch centrum: boek een eerste bezoek of een opvolgconsult bij een huisarts, cardioloog of dermatoloog, of schrijf je in op de wachtlijst voor een volle dag.",
+    "specialtiesTitle": "Specialismen en prijzen – Medisch Centrum Zonnebloem",
+    "specialtiesDesc": "Duur en prijs van een eerste bezoek en van een opvolgconsult per specialisme.",
+    "doctorsTitle": "Onze dokters – Medisch Centrum Zonnebloem",
+    "doctorsDesc": "Welke dokter patiënten ziet voor welk specialisme en wanneer.",
+    "bookTitle": "Een afspraak boeken – Medisch Centrum Zonnebloem",
+    "bookDesc": "Kies een specialisme, eerste bezoek of opvolging en een dag, en kies dan een vrij uur of schrijf je in op de wachtlijst."
+  },
+  "demoBanner": "Demowebsite – fictief medisch centrum. Boeken is gratis in deze demo en er wordt geen e-mail verstuurd. Niet voor echt medisch advies of noodgevallen.",
+  "privacy": {
+    "title": "Privacyverklaring (plaatshouder)",
+    "p1": "Dit is een demowebsite. Vervang deze tekst door je echte privacyverklaring voor je live gaat.",
+    "p2": "Een afspraak bewaart je naam, e-mail, optioneel telefoonnummer en de reden die je opgeeft. De symptomen die je aanvinkt worden enkel gecontroleerd en nooit bewaard.",
+    "p3": "Een afgewerkt bezoek wordt onthouden zodat een opvolging binnen een jaar op de kortere tijd geboekt kan worden."
+  },
+  "kind": {
+    "FIRST": "Eerste bezoek",
+    "FOLLOW_UP": "Opvolging (hier gezien in het afgelopen jaar)"
+  },
+  "flag": {
+    "chest": "Pijn of druk op de borst",
+    "breathing": "Ernstige ademhalingsproblemen",
+    "stroke": "Plotse zwakte aan één kant, onduidelijke spraak of een hangend gezicht",
+    "bleeding": "Hevig bloedverlies dat niet stopt",
+    "consciousness": "Flauwvallen of verwardheid"
+  },
+  "home": {
+    "kicker": "Gent · huisarts en specialist",
+    "title": "Een dokter op het juiste moment.",
+    "lead": "Boek een eerste bezoek of een kortere opvolging. Is de dag vol, schrijf je dan in op de wachtlijst: als iemand annuleert, gaat het vrijgekomen uur naar wie het langst wacht.",
+    "cta": "Boek een afspraak",
+    "specialtiesTitle": "Onze specialismen",
+    "rulesTitle": "Hoe het werkt",
+    "rules": "Een opvolging is korter en goedkoper en vraagt een afgewerkt bezoek bij hetzelfde specialisme in het afgelopen jaar. Annuleer online tot 24 uur vooraf.",
+    "urgentTitle": "Bij een noodgeval",
+    "urgent": "Pijn op de borst, ernstige ademhalingsproblemen, tekenen van een beroerte of hevig bloedverlies vragen een ambulance: bel 112. Die boeken we niet online."
+  },
+  "sp": {
+    "title": "Specialismen en prijzen",
+    "lead": "Een opvolging is voor patiënten die we in het afgelopen jaar bij hetzelfde specialisme zagen.",
+    "first": "Eerste bezoek",
+    "follow": "Opvolging",
+    "book": "Boeken"
+  },
+  "dr": {
+    "title": "Onze dokters",
+    "lead": "Elke dokter ziet patiënten voor één specialisme.",
+    "specialty": "Specialisme",
+    "hours": "Werkdagen"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} u {m} min",
+    "hOnly": "{h} u"
+  },
+  "day": {
+    "1": "Maandag",
+    "2": "Dinsdag",
+    "3": "Woensdag",
+    "4": "Donderdag",
+    "5": "Vrijdag",
+    "6": "Zaterdag",
+    "7": "Zondag"
+  },
+  "bk": {
+    "title": "Een afspraak boeken",
+    "lead": "Boek minstens twee uur vooraf, tot 30 dagen vooruit. Gratis annuleren tot 24 uur vooraf.",
+    "specialty": "Specialisme",
+    "kind": "Soort bezoek",
+    "day": "Dag",
+    "show": "Toon vrije uren",
+    "summary": "{time} · {price}",
+    "times": "Vrije uren op {day}",
+    "full": "Geen vrij uur die dag. Schrijf je in op de wachtlijst: wordt een uur geannuleerd, dan wordt wie het langst wacht automatisch ingeboekt.",
+    "pickOne": "Kies eerst een specialisme en een dag.",
+    "redTitle": "Heb je één van deze nu?",
+    "details": "Over jou",
+    "reason": "Reden van het bezoek (optioneel)",
+    "name": "Jouw naam",
+    "email": "E-mail (voor je privélink)",
+    "phone": "Telefoon (optioneel)",
+    "hp": "Laat dit veld leeg",
+    "submit": "Afspraak bevestigen",
+    "submitting": "Boeken…",
+    "join": "Op de wachtlijst",
+    "joining": "Inschrijven…"
+  },
+  "bkerr": {
+    "INVALID": "Controleer je naam, e-mail en telefoon.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "SLOT_TAKEN": "Sorry, dat uur is net bezet. Kies een ander.",
+    "CLOSED": "We zijn gesloten die dag.",
+    "OUT_OF_WINDOW": "Je kunt boeken vanaf vandaag tot 30 dagen vooruit.",
+    "TOO_MANY": "Je hebt al drie komende afspraken.",
+    "NOT_FOUND": "Dat specialisme is niet beschikbaar.",
+    "FOLLOWUP_NOT_ALLOWED": "Een opvolging vraagt een afgewerkt bezoek bij dit specialisme in het afgelopen jaar. Boek een eerste bezoek.",
+    "RED_FLAG": "Deze symptomen vragen dringende hulp, geen afspraak. Bel nu 112.",
+    "WAIT_NOT_NEEDED": "Er zijn vrije uren die dag, dus een wachtlijst is niet nodig. Toon de vrije uren.",
+    "TOO_MANY_WAITING": "Je staat al op de wachtlijst voor twee dagen.",
+    "DUPLICATE": "Je staat al op de wachtlijst voor die dag en dat specialisme.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  },
+  "bm": {
+    "title": "Je afspraak",
+    "newNote": "Geboekt! Bewaar deze pagina: de link is privé en zo annuleer je.",
+    "status": {
+      "CONFIRMED": "Bevestigd",
+      "COMPLETED": "Afgewerkt",
+      "CANCELLED": "Geannuleerd",
+      "NO_SHOW": "Niet verschenen"
+    },
+    "when": "Wanneer",
+    "doctor": "Dokter",
+    "specialty": "Specialisme",
+    "kind": "Bezoek",
+    "duration": "Duurt ongeveer",
+    "price": "Prijs",
+    "reason": "Reden",
+    "fromWait": "Ingeboekt vanaf de wachtlijst",
+    "cancel": "Deze afspraak annuleren",
+    "cancelled": "Afspraak geannuleerd.",
+    "late": "Online annuleren sluit 24 uur vooraf. Bel het centrum.",
+    "err": {
+      "LATE": "Te laat om online te annuleren. Bel het centrum.",
+      "BAD_STATE": "Deze afspraak kan niet meer geannuleerd worden.",
+      "NOT_FOUND": "Deze link is niet geldig."
+    }
+  },
+  "wl": {
+    "title": "Je plaats op de wachtlijst",
+    "newNote": "Je staat op de wachtlijst. Wordt een uur die dag geannuleerd en past je bezoek, dan word je automatisch ingeboekt. Bewaar deze privélink om te zien wat er gebeurd is.",
+    "status": {
+      "WAITING": "Wachtend",
+      "BOOKED": "Ingeboekt",
+      "CANCELLED": "Geannuleerd"
+    },
+    "day": "Dag",
+    "specialty": "Specialisme",
+    "kind": "Bezoek",
+    "booked": "Er kwam een uur vrij en je werd ingeboekt:",
+    "view": "Bekijk de afspraak",
+    "leave": "Wachtlijst verlaten",
+    "left": "Je hebt de wachtlijst verlaten.",
+    "err": {
+      "BAD_STATE": "Deze plaats kan niet meer opgegeven worden.",
+      "NOT_FOUND": "Deze link is niet geldig."
+    }
+  }
+}

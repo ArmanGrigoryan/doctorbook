@@ -1,0 +1,299 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "language": "Language",
+    "admin": "Staff login",
+    "specialties": "Specialties",
+    "doctors": "Doctors",
+    "book": "Book now",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy notice (placeholder)",
+    "demo": "Zonnebloem is a portfolio demo. The centre, prices and doctors are fictional."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "home": "Back to home"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalid": "Wrong email or password.",
+    "demoHint": "Demo accounts: owner@doctorbook.demo or staff@doctorbook.demo, password demo1234"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Your name",
+    "email": "Email",
+    "topic": "Topic",
+    "body": "Your message",
+    "bodyHint": "At least 10 characters.",
+    "hp": "Leave this field empty",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "privacy": "We keep your name, email and message only to answer you.",
+    "thanksTitle": "Thank you!",
+    "thanks": "Your message is in. We reply within two working days.",
+    "lead": "Questions about a visit? Write to us and we answer within a day. For emergencies, call 112."
+  },
+  "conterr": {
+    "INVALID": "Please check the form: a name, a valid email, a topic and a message of at least 10 characters.",
+    "SPAM": "Your message looks like spam and was not sent.",
+    "TOO_MANY": "Too many messages from this email today.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "messages": "Messages",
+      "activity": "Activity",
+      "signOut": "Sign out",
+      "appts": "Appointments",
+      "wait": "Waiting list",
+      "doctors": "Doctors",
+      "specialties": "Specialties"
+    },
+    "forbidden": "You do not have access to this page.",
+    "done": "Saved.",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "open": "Open",
+    "empty": "Nothing here yet.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Mark handled",
+      "reopen": "Reopen"
+    },
+    "activity": {
+      "title": "Activity history"
+    },
+    "errors": {
+      "INVALID": "Please check the input.",
+      "NOT_FOUND": "That item does not exist.",
+      "DUPLICATE": "That already exists.",
+      "SPAM": "Rejected as spam.",
+      "TOO_MANY": "Too many requests.",
+      "BAD_STATE": "That is not possible in the current state.",
+      "FORBIDDEN": "You are not allowed to do that.",
+      "TOO_EARLY": "An appointment can only be marked completed or no-show after it has started.",
+      "HAS_BOOKINGS": "That would clash with confirmed appointments. Move or cancel them first."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "today": "Patients today",
+      "upcoming": "Upcoming appointments",
+      "waiting": "People waiting",
+      "month": "Takings this month"
+    },
+    "ap": {
+      "title": "Appointments",
+      "day": "Day",
+      "show": "Show",
+      "none": "No appointments that day.",
+      "complete": "Completed",
+      "noShow": "No-show",
+      "cancel": "Cancel",
+      "with": "with {doctor}",
+      "filled": "Waiting people booked into the freed time: {n}."
+    },
+    "wl": {
+      "title": "Waiting list",
+      "lead": "Oldest first. When a time is cancelled, the longest waiter whose visit fits is booked in automatically.",
+      "who": "Patient",
+      "specialty": "Specialty",
+      "day": "Day",
+      "kind": "Visit",
+      "status": "Status",
+      "cancel": "Remove",
+      "none": "Nobody is waiting."
+    },
+    "dr": {
+      "title": "Doctors",
+      "add": "Add a doctor",
+      "name": "Name",
+      "specialty": "Specialty",
+      "hide": "Hide",
+      "show": "Show",
+      "hours": "Working days",
+      "hint": "Use 24-hour times like 09:00. Leave the start empty for a day off. The break is optional.",
+      "start": "From",
+      "end": "To",
+      "breakFrom": "Break from",
+      "breakTo": "Break to",
+      "timeOff": "Time off",
+      "from": "From (date and time)",
+      "to": "To (date and time)",
+      "reason": "Reason (optional)",
+      "addOff": "Add time off",
+      "remove": "Remove"
+    },
+    "sp": {
+      "title": "Specialties",
+      "nameEn": "Name (English)",
+      "nameNl": "Name (Dutch)",
+      "nameFr": "Name (French)",
+      "firstMinutes": "First visit, minutes (steps of 5)",
+      "followMinutes": "Follow-up, minutes (not longer than a first visit)",
+      "firstPrice": "First visit price in euro",
+      "followPrice": "Follow-up price in euro",
+      "new": "Add a specialty",
+      "hide": "Hide",
+      "show": "Show"
+    }
+  },
+  "meta": {
+    "homeTitle": "Zonnebloem Medical Centre in Ghent – book a doctor online",
+    "homeDesc": "Demo medical centre: book a first visit or a follow-up with a GP, cardiologist or dermatologist, or join the waiting list for a full day.",
+    "specialtiesTitle": "Specialties and prices – Zonnebloem Medical Centre",
+    "specialtiesDesc": "Time and price of a first visit and of a follow-up per specialty.",
+    "doctorsTitle": "Our doctors – Zonnebloem Medical Centre",
+    "doctorsDesc": "Which doctor sees patients for which specialty, and when.",
+    "bookTitle": "Book an appointment – Zonnebloem Medical Centre",
+    "bookDesc": "Choose a specialty, first visit or follow-up and a day, then pick a free time or join the waiting list."
+  },
+  "demoBanner": "Demo website – fictional medical centre. Bookings are free in this demo and no email is sent. Not for real medical advice or emergencies.",
+  "privacy": {
+    "title": "Privacy notice (placeholder)",
+    "p1": "This is a demo website. Replace this text with your real privacy notice before going live.",
+    "p2": "An appointment stores your name, email, optional phone number and the reason you give. The symptoms you tick are only checked and never stored.",
+    "p3": "A completed visit is remembered so that a follow-up within a year can be booked at the shorter time."
+  },
+  "kind": {
+    "FIRST": "First visit",
+    "FOLLOW_UP": "Follow-up (seen here in the last year)"
+  },
+  "flag": {
+    "chest": "Chest pain or pressure",
+    "breathing": "Severe difficulty breathing",
+    "stroke": "Sudden weakness on one side, slurred speech or a drooping face",
+    "bleeding": "Heavy bleeding that does not stop",
+    "consciousness": "Fainting or confusion"
+  },
+  "home": {
+    "kicker": "Ghent · family and specialist care",
+    "title": "A doctor at the right time.",
+    "lead": "Book a first visit or a shorter follow-up. If the day is full, join the waiting list: when someone cancels, the freed time goes to the person who has waited longest.",
+    "cta": "Book an appointment",
+    "specialtiesTitle": "Our specialties",
+    "rulesTitle": "How it works",
+    "rules": "A follow-up is shorter and cheaper, and needs a completed visit with the same specialty in the last year. Cancel online up to 24 hours before.",
+    "urgentTitle": "In an emergency",
+    "urgent": "Chest pain, severe breathing problems, signs of a stroke or heavy bleeding need an ambulance: call 112. We do not book those online."
+  },
+  "sp": {
+    "title": "Specialties and prices",
+    "lead": "A follow-up is for patients we saw in the same specialty in the last year.",
+    "first": "First visit",
+    "follow": "Follow-up",
+    "book": "Book"
+  },
+  "dr": {
+    "title": "Our doctors",
+    "lead": "Each doctor sees patients for one specialty.",
+    "specialty": "Specialty",
+    "hours": "Working days"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} h {m} min",
+    "hOnly": "{h} h"
+  },
+  "day": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday",
+    "7": "Sunday"
+  },
+  "bk": {
+    "title": "Book an appointment",
+    "lead": "Book at least two hours ahead, up to 30 days ahead. Cancel free up to 24 hours before.",
+    "specialty": "Specialty",
+    "kind": "Kind of visit",
+    "day": "Day",
+    "show": "Show free times",
+    "summary": "{time} · {price}",
+    "times": "Free times on {day}",
+    "full": "No free time on that day. Join the waiting list: if a time is cancelled, the person who has waited longest is booked in automatically.",
+    "pickOne": "Pick a specialty and a day first.",
+    "redTitle": "Do you have any of these right now?",
+    "details": "About you",
+    "reason": "Reason for the visit (optional)",
+    "name": "Your name",
+    "email": "Email (for your private link)",
+    "phone": "Phone (optional)",
+    "hp": "Leave this field empty",
+    "submit": "Confirm appointment",
+    "submitting": "Booking…",
+    "join": "Join the waiting list",
+    "joining": "Joining…"
+  },
+  "bkerr": {
+    "INVALID": "Please check your name, email and phone.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "SLOT_TAKEN": "Sorry, that time was just taken. Pick another one.",
+    "CLOSED": "We are closed that day.",
+    "OUT_OF_WINDOW": "You can book from today up to 30 days ahead.",
+    "TOO_MANY": "You already have three upcoming appointments.",
+    "NOT_FOUND": "That specialty is not available.",
+    "FOLLOWUP_NOT_ALLOWED": "A follow-up needs a completed visit with this specialty in the last year. Please book a first visit.",
+    "RED_FLAG": "These symptoms need urgent help, not an appointment. Call 112 now.",
+    "WAIT_NOT_NEEDED": "There are free times that day, so no waiting list is needed. Show the free times.",
+    "TOO_MANY_WAITING": "You are already on the waiting list for two days.",
+    "DUPLICATE": "You are already on the waiting list for that day and specialty.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "bm": {
+    "title": "Your appointment",
+    "newNote": "Booked! Keep this page: the link is private and it is how you cancel.",
+    "status": {
+      "CONFIRMED": "Confirmed",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled",
+      "NO_SHOW": "No-show"
+    },
+    "when": "When",
+    "doctor": "Doctor",
+    "specialty": "Specialty",
+    "kind": "Visit",
+    "duration": "Takes about",
+    "price": "Price",
+    "reason": "Reason",
+    "fromWait": "Booked from the waiting list",
+    "cancel": "Cancel this appointment",
+    "cancelled": "Appointment cancelled.",
+    "late": "Online cancelling closes 24 hours before. Please call the centre.",
+    "err": {
+      "LATE": "Too late to cancel online. Please call the centre.",
+      "BAD_STATE": "This appointment can no longer be cancelled.",
+      "NOT_FOUND": "This link is not valid."
+    }
+  },
+  "wl": {
+    "title": "Your place on the waiting list",
+    "newNote": "You are on the waiting list. If a time on that day is cancelled and your visit fits, you are booked in automatically. Keep this private link to see what happened.",
+    "status": {
+      "WAITING": "Waiting",
+      "BOOKED": "Booked",
+      "CANCELLED": "Cancelled"
+    },
+    "day": "Day",
+    "specialty": "Specialty",
+    "kind": "Visit",
+    "booked": "A time became free and you were booked in:",
+    "view": "View the appointment",
+    "leave": "Leave the waiting list",
+    "left": "You left the waiting list.",
+    "err": {
+      "BAD_STATE": "This place can no longer be given up.",
+      "NOT_FOUND": "This link is not valid."
+    }
+  }
+}
